@@ -50,9 +50,4 @@ ports for VM instances carrying the `web` network tag.
    terraform destroy -var="project_id=YOUR_GCP_PROJECT_ID"
    ```
 
-## Security Note
 
-This configuration is intentionally designed as a learning lab. In production, firewall rules
-should follow least privilege: restrict `source_ranges`, avoid broad port ranges such as
-`1000-2000` unless required, and manage the project ID and credentials outside the repository.
-Never commit service-account keys, Terraform state files, or other secrets.
